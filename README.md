@@ -1,20 +1,14 @@
-<div align="center">
+<p align="center">
+  <img src="./hero.svg" width="100%" alt="OXMETH" />
+</p>
 
-<sub>~ live session · OXMETH@github · re-renders every build ~</sub>
+<p align="center">
+  <sub>~ live session · OXMETH@github · re-renders every build ~</sub>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=67E8F9&center=true&vCenter=true&width=600&lines=OXMETH;Digital+Nomad+%C2%B7+Technology+Addict" alt="OXMETH" />
-
-<sub>Too rare to be understood. Too wild to be controlled.</sub>
-
-</div>
-
----
-
-### 👤 About
-
-A beautiful mind with a dangerous curiosity.
-Living between midnight thoughts, digital fantasies and luxury.
-Member of **NOIR Syndicate**.
+<p align="center">
+  <img src="./stats.svg" width="100%" alt="stats" />
+</p>
 
 ### 🛠 Stack
 
@@ -30,14 +24,12 @@ Member of **NOIR Syndicate**.
 ### 🎮 Featured
 
 [**The Future of PC Gaming: Next-Generation Hardware**](https://github.com/OXMETH/The-Future-of-PC-Gaming-Next-Generation-Hardware)
-CPUs, GPUs and DDR5 memory: where PC gaming is heading.
 
 ### 📊 Activity
 
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
----
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contribution graph" />
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=OXMETH&style=flat-square&color=0EA5A4&labelColor=020617&label=NIGHT+VISITORS" />
