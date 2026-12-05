@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#0EA5A4" stroke-opacity="0.12"/>
+    </pattern>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#67E8F9" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#67E8F9" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#67E8F9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="440" rx="16" fill="#020617"/>
+  <rect width="900" height="440" rx="16" fill="url(#grid)"/>
+
+  <rect x="14" y="0" width="872" height="40" fill="url(#scan)">
+    <animate attributeName="y" values="0;400;0" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <path d="M30 14 H870 L886 30 V160 L894 168 V272 L886 280 V412 L870 428 H30 L14 412 V280 L6 272 V168 L14 160 V30 Z"
+        fill="none" stroke="#0EA5A4" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <polygon points="60,38 72,45 72,59 60,66 48,59 48,45" fill="none" stroke="#67E8F9" stroke-width="2"/>
+  <circle cx="60" cy="52" r="4" fill="#67E8F9"/>
+  <text x="86" y="57" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="6">OXMETH</text>
+
+  <path d="M50 100 V86 H62 M240 86 H252 V100" fill="none" stroke="#0EA5A4" stroke-width="2"/>
+  <text x="68" y="102" fill="#67E8F9" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="3">DIGITAL NOMAD</text>
+
+  <g font-family="Arial Black, Impact, Segoe UI, sans-serif" font-weight="900" font-size="50">
+    <text x="50" y="170" fill="#FFFFFF">TOO RARE TO</text>
+    <text x="50" y="225" fill="#CFFAFE">BE UNDERSTOOD</text>
+    <text x="50" y="280" fill="#2DD4BF">STAY WILD</text>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#94A3B8">
+    <text x="50" y="312">A beautiful mind with a dangerous curiosity.</text>
+    <text x="50" y="334">Living between midnight thoughts, digital fantasies and luxury.</text>
+  </g>
+
+  <rect x="50" y="348" width="150" height="36" fill="#0EA5A4"/>
+  <text x="125" y="371" text-anchor="middle" fill="#020617" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="2">SEE MY WORK</text>
+  <rect x="214" y="348" width="140" height="36" fill="none" stroke="#67E8F9" stroke-width="1.5"/>
+  <text x="284" y="371" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" letter-spacing="2">SAY HELLO</text>
+
+  <circle cx="56" cy="408" r="4" fill="#22C55E">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="68" y="412" fill="#22C55E" font-family="Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="1">STATUS: <tspan fill="#E2E8F0">EXPLORING</tspan></text>
+
+  <g transform="translate(730,215)" fill="none">
+    <circle r="135" stroke="#67E8F9" stroke-opacity="0.6" stroke-dasharray="2 10">
+      <animateTransform attributeName="transform" type="rotate" values="0;360" dur="60s" repeatCount="indefinite"/>
+    </circle>
+    <polygon points="110,0 55,95.3 -55,95.3 -110,0 -55,-95.3 55,-95.3" stroke="#67E8F9" stroke-opacity="0.55" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="rotate" values="0;360" dur="40s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="80,0 40,69.3 -40,69.3 -80,0 -40,-69.3 40,-69.3" stroke="#0EA5A4" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="rotate" values="360;0" dur="25s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="0,-50 43.3,25 -43.3,25" fill="#67E8F9" fill-opacity="0.12" stroke="#67E8F9" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="rotate" values="0;360" dur="18s" repeatCount="indefinite"/>
+    </polygon>
+    <circle r="6" fill="#67E8F9" stroke="none">
+      <animate attributeName="r" values="4;8;4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
