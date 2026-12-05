@@ -1,0 +1,16 @@
+name: Update Activity
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: jamesgeorge007/github-activity-readme@master
+        with:
+          MAX_LINES: 6
