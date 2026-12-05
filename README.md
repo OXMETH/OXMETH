@@ -6,7 +6,3 @@
   <sub>~ live session · OXMETH@github · re-renders every build ~</sub>
 </p>
 
-<p align="center">
-  <img src="./stats.svg" width="100%" alt="stats" />
-</p>
-
